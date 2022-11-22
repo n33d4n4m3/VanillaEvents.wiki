@@ -1,3 +1,5 @@
+## Welcome to the VanillaEvents Documentation.
+
 This wiki aims to fully document the VanillaEvents (VE) datapack - including all event types that have already been added and those that are only planned so far. 
 
 The following pages might be useful for you, if you
